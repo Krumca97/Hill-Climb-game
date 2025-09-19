@@ -1,0 +1,29 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "untitled.json",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "untitled.json": {
+            "scale": 0.0156,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 20096.153846153844,
+                "y": -4903.846153846156
+            }
+        }
+    },
+    "map.lastUsedFormat": "json",
+    "map.tileWidth": 1440,
+    "openFiles": [
+        "untitled.json"
+    ],
+    "project": "Lvl1.tiled-project",
+    "recentFiles": [
+        "untitled.json"
+    ]
+}
