@@ -1,4 +1,7 @@
 # Projekt_TAMZ
+---
+**Author:** Aleš Laník (LAN0229)
+---
 
 A simple game created using the **Phaser** framework.  
 
